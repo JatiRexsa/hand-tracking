@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#000000">
+  <title>Hand Tracking</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="stage" class="mirror">
+    <video id="video" autoplay muted playsinline></video>
+    <canvas id="overlay"></canvas>
+  </main>
+
+  <div id="hud">
+    <span id="stats">FPS: -</span>
+    <span id="fingers">Jari: -</span>
+  </div>
+
+  <p id="status">Tekan "Mulai" lalu izinkan akses kamera.</p>
+
+  <nav id="controls">
+    <button id="startBtn">Mulai</button>
+    <button id="flipBtn" disabled>Ganti Kamera</button>
+    <button id="handsBtn" disabled>1 Tangan</button>
+    <button id="modeBtn">Mode: Lancar</button>
+  </nav>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
